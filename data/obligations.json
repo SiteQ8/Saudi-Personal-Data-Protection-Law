@@ -1,0 +1,1223 @@
+{
+ "id": "M/19 as amended by M/148",
+ "articles": [
+  {
+   "id": "1",
+   "ar": "المسوغ النظامي والموافقة",
+   "en": "Legal basis and consent",
+   "short_ar": "المسوغ والموافقة",
+   "short_en": "Basis and consent",
+   "goal_ar": "لماذا يحق لك أن تعالج البيانات، وكيف تثبت ذلك.",
+   "goal_en": "Why you may process the data, and how you prove it.",
+   "units": [
+    {
+     "id": "1-1",
+     "refs": [
+      "law",
+      "reg"
+     ],
+     "ref_ar": "النظام (5، 6) واللائحة (14)",
+     "ref_en": "Law (5, 6), Regulation (14)",
+     "ar": "ألا تعالج البيانات إلا بموافقة صاحبها أو بإحدى الحالات التالية.",
+     "en": "Process data only with the consent of the data subject or in one of these cases.",
+     "items": [
+      {
+       "n": "1",
+       "ar": "مصلحة متحققة لصاحبها يتعذر أو يصعب معها الاتصال به، مع الاحتفاظ بما يثبت ذلك.",
+       "en": "An actual interest of the data subject where reaching them is impossible or difficult, with proof kept of both."
+      },
+      {
+       "n": "2",
+       "ar": "نظام آخر أو اتفاق سابق يكون صاحبها طرفا فيه.",
+       "en": "Another law, or an earlier agreement the data subject is party to."
+      },
+      {
+       "n": "3",
+       "ar": "جهة عامة تحتاجها لأغراض أمنية أو متطلبات قضائية.",
+       "en": "A public entity that needs it for security or judicial purposes."
+      },
+      {
+       "n": "4",
+       "ar": "مصلحة مشروعة لجهة التحكم لا تمس حقوق صاحبها ولا تتضمن بيانات حساسة.",
+       "en": "A legitimate interest of the controller that does not harm the data subject’s rights and involves no sensitive data."
+      }
+     ],
+     "proof_ar": "سجل المعالجة وفيه المسوغ النظامي لكل نشاط.",
+     "proof_en": "The processing record, with the legal basis of each activity."
+    },
+    {
+     "id": "1-2",
+     "refs": [
+      "law",
+      "reg"
+     ],
+     "ref_ar": "النظام (5) واللائحة (11)",
+     "ref_en": "Law (5), Regulation (11)",
+     "ar": "أن تستوفي الموافقة هذه الشروط.",
+     "en": "Consent meets these conditions.",
+     "items": [
+      {
+       "n": "1",
+       "ar": "تصدر بإرادة حرة ومن دون أي طريقة مضللة.",
+       "en": "It is given freely and without misleading methods."
+      },
+      {
+       "n": "2",
+       "ar": "أغراض المعالجة واضحة ومحددة ومبينة عند طلب الموافقة أو قبله.",
+       "en": "The purposes are clear and specific, and explained when or before consent is asked for."
+      },
+      {
+       "n": "3",
+       "ar": "تصدر من كامل الأهلية.",
+       "en": "It comes from a person with full legal capacity."
+      },
+      {
+       "n": "4",
+       "ar": "توثق بطريقة تتيح التحقق منها لاحقا.",
+       "en": "It is documented so that it can be verified later."
+      },
+      {
+       "n": "5",
+       "ar": "لكل غرض موافقة مستقلة.",
+       "en": "Each purpose has its own consent."
+      }
+     ],
+     "proof_ar": "نموذج الموافقة وسجل فيه وقت كل موافقة ووسيلتها.",
+     "proof_en": "The consent form, and a log with the time and method of each consent."
+    },
+    {
+     "id": "1-3",
+     "refs": [
+      "reg"
+     ],
+     "ref_ar": "اللائحة (11)",
+     "ref_en": "Regulation (11)",
+     "ar": "أن تكون الموافقة صريحة إذا شملت المعالجة بيانات حساسة أو ائتمانية، أو كانت القرارات ستبنى بالكامل على معالجة آلية.",
+     "en": "Get explicit consent if the processing involves sensitive or credit data, or if decisions will rest entirely on automated processing.",
+     "when": [
+      "sensitive",
+      "health",
+      "credit",
+      "watch"
+     ],
+     "proof_ar": "نص الموافقة الصريحة وسجلها.",
+     "proof_en": "The wording of the explicit consent and its log."
+    },
+    {
+     "id": "1-4",
+     "refs": [
+      "law",
+      "reg"
+     ],
+     "ref_ar": "النظام (5) واللائحة (12)",
+     "ref_en": "Law (5), Regulation (12)",
+     "ar": "أن يستطيع صاحب البيانات العدول عن موافقته في أي وقت بإجراء لا يصعب عن إجراء إعطائها، فتوقف المعالجة وتطلب ممن أفصحت لهم إتلاف البيانات.",
+     "en": "Let data subjects withdraw consent at any time, as easily as they gave it. Then stop the processing and ask those you disclosed the data to to destroy it.",
+     "proof_ar": "إجراء العدول وتجربة موثقة له.",
+     "proof_en": "The withdrawal procedure and a documented test of it."
+    },
+    {
+     "id": "1-5",
+     "refs": [
+      "law"
+     ],
+     "ref_ar": "النظام (7)",
+     "ref_en": "Law (7)",
+     "ar": "ألا تجعل الموافقة شرطا لتقديم خدمة أو منفعة، إلا إذا كانت الخدمة مرتبطة مباشرة بمعالجة تلك البيانات.",
+     "en": "Do not make consent a condition for a service or benefit, unless the service is directly tied to processing that data.",
+     "proof_ar": "مراجعة نماذج التسجيل والطلبات.",
+     "proof_en": "A review of sign-up and application forms."
+    },
+    {
+     "id": "1-6",
+     "refs": [
+      "reg"
+     ],
+     "ref_ar": "اللائحة (13)",
+     "ref_en": "Regulation (13)",
+     "ar": "أن تأخذ موافقة الولي الشرعي وتتحقق من ولايته، وألا تضر موافقته بمصالح صاحب البيانات، وأن يمارس صاحبها حقوقه حين تكتمل أهليته.",
+     "en": "Get the consent of the legal guardian and verify the guardianship. The consent must not harm the data subject, who exercises their own rights once they have full capacity.",
+     "when": [
+      "minors"
+     ],
+     "proof_ar": "نموذج موافقة الولي وطريقة التحقق من الولاية.",
+     "proof_en": "The guardian consent form and how guardianship is verified."
+    },
+    {
+     "id": "1-7",
+     "refs": [
+      "law",
+      "reg"
+     ],
+     "ref_ar": "النظام (6) واللائحة (16)",
+     "ref_en": "Law (6), Regulation (16)",
+     "ar": "أن تجري تقويما موثقا قبل المعالجة لمصلحة مشروعة، فيه هذه العناصر، ولا ينطبق هذا المسوغ على الجهات العامة.",
+     "en": "Carry out a documented assessment with these parts before processing for a legitimate interest. Public entities cannot use this basis.",
+     "when": [
+      "legit"
+     ],
+     "items": [
+      {
+       "n": "1",
+       "ar": "المعالجة وأغراضها ونوع البيانات وفئات أصحابها.",
+       "en": "The processing, its purposes, the type of data and the categories of data subjects."
+      },
+      {
+       "n": "2",
+       "ar": "مشروعية الغرض وعدم مخالفته للأنظمة.",
+       "en": "That the purpose is lawful."
+      },
+      {
+       "n": "3",
+       "ar": "ضرورة المعالجة لتحقيق الغرض.",
+       "en": "That the processing is necessary for the purpose."
+      },
+      {
+       "n": "4",
+       "ar": "الضرر المحتمل على أصحاب البيانات وحقوقهم.",
+       "en": "Possible harm to data subjects and their rights."
+      },
+      {
+       "n": "5",
+       "ar": "التدابير التي تجنب المخاطر.",
+       "en": "Measures that avoid the risks."
+      }
+     ],
+     "proof_ar": "تقويم المصلحة المشروعة لكل نشاط.",
+     "proof_en": "The legitimate interest assessment of each activity."
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ar": "الجمع والإبلاغ",
+   "en": "Collection and notice",
+   "short_ar": "الجمع والإبلاغ",
+   "short_en": "Collection",
+   "goal_ar": "ما تجمعه، ومن أين، وما تخبر به صاحبه.",
+   "goal_en": "What you collect, from where, and what you tell its owner.",
+   "units": [
+    {
+     "id": "2-1",
+     "refs": [
+      "law",
+      "reg"
+     ],
+     "ref_ar": "النظام (10) واللائحة (18)",
+     "ref_en": "Law (10), Regulation (18)",
+     "ar": "أن تجمع البيانات من صاحبها مباشرة وتستخدمها للغرض الذي جمعت له، ولا تخرج عن ذلك إلا في الحالات التي يحددها النظام.",
+     "en": "Collect data directly from the data subject and use it only for the purpose it was collected for, except in the cases the Law allows.",
+     "proof_ar": "قائمة مصادر البيانات وأغراضها.",
+     "proof_en": "A list of data sources and purposes."
+    },
+    {
+     "id": "2-2",
+     "refs": [
+      "law",
+      "reg"
+     ],
+     "ref_ar": "النظام (11) واللائحة (19)",
+     "ref_en": "Law (11), Regulation (19)",
+     "ar": "أن تجمع الحد الأدنى اللازم للغرض بطريقة واضحة وآمنة، وتستخدم مخططا يربط كل بيان بسبب الحاجة إليه أو وسيلة مثله.",
+     "en": "Collect the minimum needed for the purpose, by clear and secure methods. Use a data map that ties each item to why it is needed, or a similar means.",
+     "proof_ar": "مخطط البيانات لكل نموذج جمع.",
+     "proof_en": "A data map for each collection form."
+    },
+    {
+     "id": "2-3",
+     "refs": [
+      "law"
+     ],
+     "ref_ar": "النظام (12)",
+     "ref_en": "Law (12)",
+     "ar": "أن تضع سياسة خصوصية وتتيحها لأصحاب البيانات قبل جمعها، وفيها الغرض والبيانات المطلوبة وطريقة جمعها وحفظها ومعالجتها وإتلافها وحقوق أصحابها.",
+     "en": "Have a privacy policy and make it available before collection. It covers the purpose, the data, how it is collected, stored, processed and destroyed, and the rights of data subjects.",
+     "proof_ar": "سياسة الخصوصية المنشورة وتاريخ آخر تحديث.",
+     "proof_en": "The published privacy policy and the date it was last updated."
+    },
+    {
+     "id": "2-4",
+     "refs": [
+      "law",
+      "reg"
+     ],
+     "ref_ar": "النظام (13) واللائحة (4)",
+     "ref_en": "Law (13), Regulation (4)",
+     "ar": "أن تبلغ صاحب البيانات بما يلي عند الجمع منه أو قبله.",
+     "en": "Tell the data subject the following when or before you collect from them.",
+     "items": [
+      {
+       "n": "1",
+       "ar": "اسم الجهة النظامي وبيانات التواصل معها ومع مسؤول حماية البيانات إن وجد.",
+       "en": "The legal name of the entity, and contact details for it and its data protection officer if it has one."
+      },
+      {
+       "n": "2",
+       "ar": "المسوغ النظامي والغرض بصورة محددة وصريحة.",
+       "en": "The legal basis and the purpose, specific and explicit."
+      },
+      {
+       "n": "3",
+       "ar": "مدة الاحتفاظ أو معايير حسابها.",
+       "en": "The retention period, or how it is worked out."
+      },
+      {
+       "n": "4",
+       "ar": "حقوقه وكيف يمارسها، وكيف يعدل عن موافقته.",
+       "en": "Their rights and how to use them, and how to withdraw consent."
+      },
+      {
+       "n": "5",
+       "ar": "ما هو إلزامي من البيانات وما هو اختياري، وأثر عدم تقديمها.",
+       "en": "Which data is mandatory and which is optional, and what happens if it is not provided."
+      },
+      {
+       "n": "6",
+       "ar": "من سيفصح لهم عنها، وهل تنقل إلى خارج المملكة.",
+       "en": "Who it will be disclosed to, and whether it leaves the Kingdom."
+      }
+     ],
+     "proof_ar": "نص الإبلاغ في كل نقطة جمع.",
+     "proof_en": "The notice text at each collection point."
+    },
+    {
+     "id": "2-5",
+     "refs": [
+      "reg"
+     ],
+     "ref_ar": "اللائحة (4)",
+     "ref_en": "Regulation (4)",
+     "ar": "أن تبلغه أيضا بطرق جمع البيانات الحساسة إن وجدت، وبوسائل حماية بياناته، وبما إذا كانت القرارات ستبنى بالكامل على معالجة آلية.",
+     "en": "Also tell them how sensitive data is collected if there is any, how their data is protected, and whether decisions will rest entirely on automated processing.",
+     "when": [
+      "watch",
+      "minors"
+     ],
+     "proof_ar": "فقرة مضافة في نص الإبلاغ.",
+     "proof_en": "An added paragraph in the notice."
+    },
+    {
+     "id": "2-6",
+     "refs": [
+      "law",
+      "reg"
+     ],
+     "ref_ar": "النظام (10) واللائحة (4، 15)",
+     "ref_en": "Law (10), Regulation (4, 15)",
+     "ar": "إذا جمعت البيانات من غير صاحبها، أن تبلغه بمصدرها وفئاتها وبقية المعلومات خلال 30 يوما من تلقيها، إلا في الحالات التي تستثنيها اللائحة.",
+     "en": "If the data came from someone else, tell the data subject its source, its categories and the rest of the information within 30 days of receiving it, unless the Regulation exempts the case.",
+     "when": [
+      "indirect"
+     ],
+     "proof_ar": "سجل الإبلاغ وتاريخ تلقي البيانات.",
+     "proof_en": "The log of notices and the dates the data was received."
+    },
+    {
+     "id": "2-7",
+     "refs": [
+      "law",
+      "reg"
+     ],
+     "ref_ar": "النظام (10) واللائحة (4، 18)",
+     "ref_en": "Law (10), Regulation (4, 18)",
+     "ar": "أن تبلغ صاحب البيانات قبل معالجتها لغرض آخر، وتحدد الغرض الجديد في السجل وتقتصر على الحد الأدنى.",
+     "en": "Tell the data subject before you process the data for another purpose. Set out the new purpose in the record and keep to the minimum.",
+     "proof_ar": "قرار الغرض الجديد وقيده في السجل.",
+     "proof_en": "The decision on the new purpose and its entry in the record."
+    },
+    {
+     "id": "2-8",
+     "refs": [
+      "reg"
+     ],
+     "ref_ar": "اللائحة (4)",
+     "ref_en": "Regulation (4)",
+     "ar": "أن تصوغ المعلومات بلغة مناسبة إذا علمت أن صاحب البيانات ناقص الأهلية.",
+     "en": "Put the information in suitable language if you know the data subject lacks full legal capacity.",
+     "when": [
+      "minors"
+     ],
+     "proof_ar": "نسخة مبسطة من نص الإبلاغ.",
+     "proof_en": "A simplified version of the notice."
+    },
+    {
+     "id": "2-9",
+     "refs": [
+      "law",
+      "reg"
+     ],
+     "ref_ar": "النظام (28) واللائحة (31)",
+     "ref_en": "Law (28), Regulation (31)",
+     "ar": "ألا تصور الوثائق الرسمية التي تحدد الهوية أو تنسخها إلا بطلب جهة عامة مختصة أو تنفيذا لنظام، وأن تحميها وتتلفها فور انتهاء الغرض.",
+     "en": "Do not photograph or copy official identity documents unless a competent public entity asks or a law requires it. Protect them and destroy them once the purpose ends.",
+     "proof_ar": "جرد لكل موضع تطلب فيه صورة الهوية ومسوغه.",
+     "proof_en": "A list of every point where an ID copy is requested, and why."
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ar": "حقوق أصحاب البيانات",
+   "en": "Rights of data subjects",
+   "short_ar": "الحقوق",
+   "short_en": "Rights",
+   "goal_ar": "كيف تستقبل طلباتهم وترد عليها في وقتها.",
+   "goal_en": "How you receive their requests and answer on time.",
+   "units": [
+    {
+     "id": "3-1",
+     "refs": [
+      "law",
+      "reg"
+     ],
+     "ref_ar": "النظام (21) واللائحة (3)",
+     "ref_en": "Law (21), Regulation (3)",
+     "ar": "أن تنفذ الطلب خلال 30 يوما، ولك التمديد 30 يوما أخرى إذا احتاج جهدا غير متوقع أو تعددت الطلبات، بشرط إشعار صاحبه مسبقا بالتمديد ومبرراته.",
+     "en": "Carry out a request within 30 days. You may extend by another 30 if it needs unexpected effort or the person sent several, provided you tell them in advance and say why.",
+     "proof_ar": "سجل الطلبات وفيه تاريخ الاستلام والرد.",
+     "proof_en": "The request log, with dates received and answered."
+    },
+    {
+     "id": "3-2",
+     "refs": [
+      "reg"
+     ],
+     "ref_ar": "اللائحة (3)",
+     "ref_en": "Regulation (3)",
+     "ar": "أن تتحقق من هوية مقدم الطلب قبل تنفيذه، وتوثق كل الطلبات بما فيها الشفهية.",
+     "en": "Verify who is asking before you act, and document every request, spoken ones included.",
+     "proof_ar": "خطوة التحقق في الإجراء وسجل الطلبات.",
+     "proof_en": "The verification step in the procedure, and the request log."
+    },
+    {
+     "id": "3-3",
+     "refs": [
+      "reg"
+     ],
+     "ref_ar": "اللائحة (3)",
+     "ref_en": "Regulation (3)",
+     "ar": "ألا ترفض طلبا إلا إذا تكرر بلا مبرر أو احتاج جهدا غير عادي، وأن تسبب الرفض وتشعر صاحبه به.",
+     "en": "Refuse a request only if it is repeated without reason or needs unusual effort. Give the reason and tell the person.",
+     "proof_ar": "نموذج رد الرفض المسبب.",
+     "proof_en": "A template for a reasoned refusal."
+    },
+    {
+     "id": "3-4",
+     "refs": [
+      "reg"
+     ],
+     "ref_ar": "اللائحة (10)",
+     "ref_en": "Regulation (10)",
+     "ar": "أن توفر لأصحاب البيانات وسائل تواصل مناسبة لطلباتهم، مثل البريد الإلكتروني أو الرسائل النصية أو التطبيق أو العنوان الوطني.",
+     "en": "Offer suitable channels for requests, such as email, text message, an app or the national address.",
+     "proof_ar": "قنوات الطلب المنشورة.",
+     "proof_en": "The published request channels."
+    },
+    {
+     "id": "3-5",
+     "refs": [
+      "law",
+      "reg"
+     ],
+     "ref_ar": "النظام (4، 9) واللائحة (5، 6)",
+     "ref_en": "Law (4, 9), Regulation (5, 6)",
+     "ar": "أن تمكن صاحب البيانات من الوصول إلى بياناته والحصول على نسخة مقروءة بصيغة إلكترونية شائعة، دون كشف بيانات غيره.",
+     "en": "Let data subjects access their data and get a readable copy in a common electronic format, without exposing anyone else’s data.",
+     "proof_ar": "تجربة طلب وصول ونسخة منه.",
+     "proof_en": "A tested access request and its copy."
+    },
+    {
+     "id": "3-6",
+     "refs": [
+      "law",
+      "reg"
+     ],
+     "ref_ar": "النظام (17) واللائحة (7، 22)",
+     "ref_en": "Law (17), Regulation (7, 22)",
+     "ar": "أن تصحح البيانات عند الطلب أو متى علمت بخطئها، وتشعر صاحبها ومن أفصحت لهم، وتتلف وثائق الإثبات بعد التحقق.",
+     "en": "Correct data on request or when you learn it is wrong. Tell the data subject and those you disclosed it to, and destroy the supporting documents after checking them.",
+     "proof_ar": "سجل التصحيحات والإشعارات.",
+     "proof_en": "The log of corrections and notices."
+    },
+    {
+     "id": "3-7",
+     "refs": [
+      "reg"
+     ],
+     "ref_ar": "اللائحة (3، 13)",
+     "ref_en": "Regulation (3, 13)",
+     "ar": "أن يمارس الولي الشرعي هذه الحقوق عن ناقص الأهلية أو عديمها.",
+     "en": "Let the legal guardian exercise these rights for a person without full legal capacity.",
+     "when": [
+      "minors"
+     ],
+     "proof_ar": "مسار طلب خاص بالأولياء.",
+     "proof_en": "A request path for guardians."
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ar": "المعالجة وتقويم الأثر",
+   "en": "Processing and impact assessment",
+   "short_ar": "المعالجة",
+   "short_en": "Processing",
+   "goal_ar": "ما تراعيه وأنت تستخدم البيانات، وما تضيفه بعض الأنواع والأغراض.",
+   "goal_en": "What to observe while you use the data, and what some types and purposes add.",
+   "units": [
+    {
+     "id": "4-1",
+     "refs": [
+      "law",
+      "reg"
+     ],
+     "ref_ar": "النظام (14) واللائحة (22)",
+     "ref_en": "Law (14), Regulation (22)",
+     "ar": "أن تتحقق من دقة البيانات واكتمالها وحداثتها قبل معالجتها، وتراجعها دوريا، وتوقف المعالجة إذا كان الخطأ فيها يضر بصاحبها حتى تصحح.",
+     "en": "Check that data is accurate, complete and current before processing it, and review it periodically. If an error could harm the person, stop until it is corrected.",
+     "proof_ar": "جدول مراجعة جودة البيانات.",
+     "proof_en": "The data quality review schedule."
+    },
+    {
+     "id": "4-2",
+     "refs": [
+      "law",
+      "reg"
+     ],
+     "ref_ar": "النظام (22) واللائحة (25)",
+     "ref_en": "Law (22), Regulation (25)",
+     "ar": "أن تعد تقويم أثر مكتوبا في هذه الحالات.",
+     "en": "Prepare a written impact assessment in these cases.",
+     "items": [
+      {
+       "n": "1",
+       "ar": "معالجة بيانات حساسة.",
+       "en": "Processing sensitive data."
+      },
+      {
+       "n": "2",
+       "ar": "جمع مجموعتين أو أكثر من مصادر مختلفة أو مقارنتها أو ربطها.",
+       "en": "Collecting, comparing or linking two or more sets from different sources."
+      },
+      {
+       "n": "3",
+       "ar": "معالجة واسعة أو متكررة لبيانات ناقصي الأهلية، أو مراقبة مستمرة، أو تقنيات ناشئة، أو قرارات مبنية على معالجة آلية.",
+       "en": "Large-scale or repeated processing of the data of people without full capacity, continuous monitoring, emerging technologies, or decisions based on automated processing."
+      },
+      {
+       "n": "4",
+       "ar": "منتج أو خدمة يحتمل أن تضر بالخصوصية ضررا جسيما.",
+       "en": "A product or service likely to cause serious harm to privacy."
+      }
+     ],
+     "proof_ar": "قائمة الأنشطة التي تحتاج تقويما وتقاويمها.",
+     "proof_en": "The list of activities that need an assessment, and the assessments."
+    },
+    {
+     "id": "4-3",
+     "refs": [
+      "reg"
+     ],
+     "ref_ar": "اللائحة (25)",
+     "ref_en": "Regulation (25)",
+     "ar": "أن يتضمن التقويم الغرض والمسوغ والوصف والنطاق والسياق والضرورة والآثار والتدابير، وتعطي جهة المعالجة نسخة منه، وتعيده إذا أظهر ضررا بعد معالجة أسبابه.",
+     "en": "Cover the purpose, basis, description, scope, context, necessity, effects and measures. Give the processor a copy. If it shows harm, fix the causes and assess again.",
+     "proof_ar": "التقويم المعتمد وتاريخ إعادته.",
+     "proof_en": "The approved assessment and the date it was repeated."
+    },
+    {
+     "id": "4-4",
+     "refs": [
+      "reg"
+     ],
+     "ref_ar": "اللائحة (9)",
+     "ref_en": "Regulation (9)",
+     "ar": "إذا أخفيت الهوية، أن تتأكد من تعذر التعرف على صاحبها مرة أخرى، وتقيس فاعلية الطريقة وتحدثها، وما أخفيت هويته نهائيا لا يعد بيانات شخصية.",
+     "en": "If you anonymise data, make sure the person cannot be identified again, and test and update the method. Data that is permanently anonymised is not personal data.",
+     "proof_ar": "اختبار إعادة التعرف.",
+     "proof_en": "A re-identification test."
+    },
+    {
+     "id": "4-5",
+     "refs": [
+      "law"
+     ],
+     "ref_ar": "النظام (41)",
+     "ref_en": "Law (41)",
+     "ar": "أن يحافظ كل من يعالج البيانات على سريتها، حتى بعد انتهاء عمله أو عقده.",
+     "en": "Everyone who processes the data keeps it confidential, even after their job or contract ends.",
+     "proof_ar": "تعهدات السرية وعقود العمل.",
+     "proof_en": "Confidentiality undertakings and employment contracts."
+    },
+    {
+     "id": "4-6",
+     "refs": [
+      "law",
+      "reg"
+     ],
+     "ref_ar": "النظام (23) واللائحة (26)",
+     "ref_en": "Law (23), Regulation (26)",
+     "ar": "في البيانات الصحية، أن تطبق ضوابط الجهات الصحية، وتوزع المهام وتدرج الصلاحيات، وتوثق كل مرحلة والمسؤول عنها، وتقتصر على الحد الأدنى.",
+     "en": "For health data, apply the rules of the health authorities, separate duties and tier access, document each stage and who is responsible for it, and keep to the minimum.",
+     "when": [
+      "health"
+     ],
+     "proof_ar": "مصفوفة الصلاحيات وسجل مراحل المعالجة.",
+     "proof_en": "The access matrix and the log of processing stages."
+    },
+    {
+     "id": "4-7",
+     "refs": [
+      "law",
+      "reg"
+     ],
+     "ref_ar": "النظام (24) واللائحة (27)",
+     "ref_en": "Law (24), Regulation (27)",
+     "ar": "في البيانات الائتمانية، أن تطبق ضوابط البنك المركزي السعودي، وتأخذ موافقة صاحبها وتشعره عند طلب الإفصاح عنها.",
+     "en": "For credit data, apply the rules of the Saudi Central Bank, get the data subject’s consent, and notify them when its disclosure is requested.",
+     "when": [
+      "credit"
+     ],
+     "proof_ar": "سجل الموافقات وإشعارات الإفصاح.",
+     "proof_en": "The log of consents and disclosure notices."
+    },
+    {
+     "id": "4-8",
+     "refs": [
+      "law",
+      "reg"
+     ],
+     "ref_ar": "النظام (25) واللائحة (28)",
+     "ref_en": "Law (25), Regulation (28)",
+     "ar": "قبل إرسال مواد دعائية أو توعوية، أن تأخذ موافقة من لا تعامل سابق لك معه، وتذكر اسمك بوضوح، وتوقف الإرسال فور طلبه ومن دون مقابل.",
+     "en": "Before you send promotional or awareness material, get the consent of anyone you have not dealt with before. Name yourself clearly, and stop at once and free of charge when asked.",
+     "when": [
+      "market"
+     ],
+     "proof_ar": "سجل الموافقات ورابط الإيقاف.",
+     "proof_en": "The consent log and the opt-out link."
+    },
+    {
+     "id": "4-9",
+     "refs": [
+      "law",
+      "reg"
+     ],
+     "ref_ar": "النظام (26) واللائحة (29)",
+     "ref_en": "Law (26), Regulation (29)",
+     "ar": "قبل التسويق المباشر، أن تأخذ موافقة صاحب البيانات وتتيح له الإيقاف بسهولة، ولا تستخدم البيانات الحساسة في التسويق.",
+     "en": "Before direct marketing, get the data subject’s consent and give them an easy way to stop it. Do not use sensitive data for marketing.",
+     "when": [
+      "market"
+     ],
+     "proof_ar": "قوائم التسويق ومصدر كل موافقة.",
+     "proof_en": "Marketing lists and the source of each consent."
+    },
+    {
+     "id": "4-10",
+     "refs": [
+      "law",
+      "reg"
+     ],
+     "ref_ar": "النظام (27) واللائحة (30)",
+     "ref_en": "Law (27), Regulation (30)",
+     "ar": "في الأغراض العلمية أو البحثية أو الإحصائية دون موافقة، أن تحدد الغرض في السجل وتقتصر على الحد الأدنى وترمز البيانات ما لم يؤثر ذلك في الغرض.",
+     "en": "For scientific, research or statistical purposes without consent, define the purpose in the record, keep to the minimum, and pseudonymise the data unless that defeats the purpose.",
+     "when": [
+      "research"
+     ],
+     "proof_ar": "قيد البحث في السجل وطريقة الترميز.",
+     "proof_en": "The research entry in the record and the pseudonymisation method."
+    },
+    {
+     "id": "4-11",
+     "refs": [
+      "reg"
+     ],
+     "ref_ar": "اللائحة (21)",
+     "ref_en": "Regulation (21)",
+     "ar": "في الجهة العامة، أن ترتبط المصلحة العامة باختصاصها النظامي، وتكون محددة وضرورية، وتقيد العملية في السجل بالحد الأدنى من البيانات.",
+     "en": "In a public entity, tie the public interest to its legal mandate, make it specific and necessary, and log the operation with the minimum data.",
+     "when": [
+      "public"
+     ],
+     "proof_ar": "قيد العملية وسندها النظامي.",
+     "proof_en": "The log entry and its legal ground."
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ar": "الأمن والتسرب",
+   "en": "Security and breaches",
+   "short_ar": "الأمن والتسرب",
+   "short_en": "Security, breaches",
+   "goal_ar": "كيف تحمي البيانات، وما تفعله إذا تسربت.",
+   "goal_en": "How you protect the data, and what you do if it leaks.",
+   "units": [
+    {
+     "id": "5-1",
+     "refs": [
+      "law",
+      "reg"
+     ],
+     "ref_ar": "النظام (19) واللائحة (23)",
+     "ref_en": "Law (19), Regulation (23)",
+     "ar": "أن تطبق تدابير تنظيمية وإدارية وتقنية لحماية البيانات، وتلتزم بضوابط الهيئة الوطنية للأمن السيبراني، أو بأفضل الممارسات إن لم تكن ملزما بها.",
+     "en": "Apply organisational, administrative and technical measures. Follow the controls of the National Cybersecurity Authority, or recognised best practice if those do not bind you.",
+     "proof_ar": "تقييم الضوابط السيبرانية المطبقة.",
+     "proof_en": "An assessment of the cybersecurity controls in place."
+    },
+    {
+     "id": "5-2",
+     "refs": [
+      "law",
+      "reg"
+     ],
+     "ref_ar": "النظام (20) واللائحة (24)",
+     "ref_en": "Law (20), Regulation (24)",
+     "ar": "أن تشعر سدايا خلال 72 ساعة من علمك بتسرب قد يضر بالبيانات أو بصاحبها أو يتعارض مع حقوقه، وفي الإشعار هذه المعلومات.",
+     "en": "Notify SDAIA within 72 hours of learning of a breach that may harm the data or the data subject or conflict with their rights. The notice holds this information.",
+     "items": [
+      {
+       "n": "1",
+       "ar": "وصف الحادثة ووقتها وكيف وقعت ومتى علمت بها.",
+       "en": "What happened, when and how, and when you learned of it."
+      },
+      {
+       "n": "2",
+       "ar": "نوع البيانات وفئات أصحابها وأعدادهم الفعلية أو التقريبية.",
+       "en": "The type of data, and the categories and actual or approximate number of people."
+      },
+      {
+       "n": "3",
+       "ar": "المخاطر والتدابير المتخذة والمستقبلية.",
+       "en": "The risks, and the measures taken and planned."
+      },
+      {
+       "n": "4",
+       "ar": "هل أشعرت أصحاب البيانات أو ستشعرهم.",
+       "en": "Whether data subjects were or will be notified."
+      },
+      {
+       "n": "5",
+       "ar": "بيانات التواصل.",
+       "en": "Contact details."
+      }
+     ],
+     "proof_ar": "إجراء الاستجابة وتجربة موثقة له.",
+     "proof_en": "The response procedure and a documented exercise."
+    },
+    {
+     "id": "5-3",
+     "refs": [
+      "reg"
+     ],
+     "ref_ar": "اللائحة (24)",
+     "ref_en": "Regulation (24)",
+     "ar": "إذا لم تكتمل المعلومات خلال 72 ساعة، أن تقدم الباقي في أقرب وقت مع مبررات التأخير.",
+     "en": "If information is missing at 72 hours, send the rest as soon as possible with the reasons for the delay.",
+     "proof_ar": "مسودة الإشعار اللاحق.",
+     "proof_en": "A draft of the follow-up notice."
+    },
+    {
+     "id": "5-4",
+     "refs": [
+      "law",
+      "reg"
+     ],
+     "ref_ar": "النظام (20) واللائحة (24)",
+     "ref_en": "Law (20), Regulation (24)",
+     "ar": "أن تشعر أصحاب البيانات دون تأخير غير مبرر وبلغة مبسطة إذا كان التسرب قد يضرهم، وتبين ما حدث والمخاطر والتدابير وكيف يتواصلون معك وما ينصحون بفعله.",
+     "en": "If the breach may harm them, notify data subjects without undue delay and in plain language: what happened, the risks and measures, how to reach you, and what you advise them to do.",
+     "proof_ar": "نص الإشعار الجاهز وقناة إرساله.",
+     "proof_en": "The ready notice text and its channel."
+    },
+    {
+     "id": "5-5",
+     "refs": [
+      "reg"
+     ],
+     "ref_ar": "اللائحة (24)",
+     "ref_en": "Regulation (24)",
+     "ar": "أن تحتفظ بنسخة من الإشعارات وتوثق التدابير التصحيحية والمستندات الداعمة.",
+     "en": "Keep a copy of the notices, and document the corrective measures and supporting papers.",
+     "proof_ar": "ملف كل حادثة.",
+     "proof_en": "A file for each incident."
+    },
+    {
+     "id": "5-6",
+     "refs": [
+      "reg"
+     ],
+     "ref_ar": "اللائحة (24)",
+     "ref_en": "Regulation (24)",
+     "ar": "أن تستوفي أيضا بلاغات الهيئة الوطنية للأمن السيبراني وأي جهة أخرى تلزمك، فإشعار سدايا لا يغني عنها.",
+     "en": "Also make the reports the National Cybersecurity Authority or any other regulator requires. Notifying SDAIA does not replace them.",
+     "proof_ar": "قائمة جهات الإبلاغ ومهلها.",
+     "proof_en": "A list of who to report to and by when."
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ar": "الإفصاح وجهات المعالجة والنقل",
+   "en": "Disclosure, processors and transfer",
+   "short_ar": "الإفصاح والنقل",
+   "short_en": "Disclosure, transfer",
+   "goal_ar": "من تصل إليه البيانات خارج جهتك، وبأي ضمانات.",
+   "goal_en": "Who outside your entity gets the data, and with what safeguards.",
+   "units": [
+    {
+     "id": "6-1",
+     "refs": [
+      "law",
+      "reg"
+     ],
+     "ref_ar": "النظام (15) واللائحة (20)",
+     "ref_en": "Law (15), Regulation (20)",
+     "ar": "ألا تفصح عن البيانات إلا في إحدى هذه الحالات.",
+     "en": "Disclose data only in one of these cases.",
+     "items": [
+      {
+       "n": "1",
+       "ar": "موافقة صاحبها.",
+       "en": "Consent of the data subject."
+      },
+      {
+       "n": "2",
+       "ar": "جمعت من مصدر متاح للعموم بشكل نظامي.",
+       "en": "It was collected from a source lawfully open to the public."
+      },
+      {
+       "n": "3",
+       "ar": "طلب جهة عامة لمصلحة عامة أو أمنية أو لتنفيذ نظام أو متطلبات قضائية.",
+       "en": "A public entity asks for it for public interest, security, another law or judicial needs."
+      },
+      {
+       "n": "4",
+       "ar": "حماية الصحة أو السلامة العامة أو حياة أفراد.",
+       "en": "Protecting public health or safety, or the life of individuals."
+      },
+      {
+       "n": "5",
+       "ar": "إفصاح لا يحدد هوية صاحبها.",
+       "en": "A disclosure that does not identify the person."
+      },
+      {
+       "n": "6",
+       "ar": "مصلحة مشروعة لا تمس حقوقه ولا تتضمن بيانات حساسة.",
+       "en": "A legitimate interest that does not harm their rights and involves no sensitive data."
+      }
+     ],
+     "proof_ar": "سجل الإفصاح وفيه الحالة المعتمد عليها.",
+     "proof_en": "The disclosure log, with the case relied on."
+    },
+    {
+     "id": "6-2",
+     "refs": [
+      "law"
+     ],
+     "ref_ar": "النظام (16)",
+     "ref_en": "Law (16)",
+     "ar": "أن تمتنع عن الإفصاح إذا كان يهدد الأمن أو مصالح المملكة أو سلامة أفراد، أو يخل بتحقيق أو محاكمة، أو يمس خصوصية غير صاحبها، وبقية ما تذكره المادة.",
+     "en": "Do not disclose if it would threaten security, the Kingdom’s interests or someone’s safety, prejudice an investigation or trial, violate another person’s privacy, or fall under the other cases of the article.",
+     "proof_ar": "خطوة مراجعة قبل كل إفصاح.",
+     "proof_en": "A review step before each disclosure."
+    },
+    {
+     "id": "6-3",
+     "refs": [
+      "reg"
+     ],
+     "ref_ar": "اللائحة (20)",
+     "ref_en": "Regulation (20)",
+     "ar": "أن يرتبط كل إفصاح بغرض محدد ويقتصر على الحد الأدنى، وتقيده في السجل بتاريخه وطريقته وغرضه.",
+     "en": "Tie each disclosure to a specific purpose, keep it to the minimum, and log its date, method and purpose.",
+     "proof_ar": "قيود الإفصاح في سجل المعالجة.",
+     "proof_en": "Disclosure entries in the processing record."
+    },
+    {
+     "id": "6-4",
+     "refs": [
+      "law",
+      "reg"
+     ],
+     "ref_ar": "النظام (8) واللائحة (17)",
+     "ref_en": "Law (8), Regulation (17)",
+     "ar": "أن تختار جهة معالجة بضمانات كافية، وتبرم معها اتفاقا فيه ما يلي.",
+     "en": "Choose a processor with sufficient safeguards, under an agreement with the following.",
+     "when": [
+      "processor"
+     ],
+     "items": [
+      {
+       "n": "1",
+       "ar": "غرض المعالجة ومدتها وفئات البيانات.",
+       "en": "The purpose, duration and categories of data."
+      },
+      {
+       "n": "2",
+       "ar": "إشعارك بأي تسرب دون تأخير غير مبرر.",
+       "en": "Notice to you of any breach without undue delay."
+      },
+      {
+       "n": "3",
+       "ar": "خضوعها لأنظمة دول أخرى وأثره.",
+       "en": "Whether foreign laws apply to it, and their effect."
+      },
+      {
+       "n": "4",
+       "ar": "إشعارك بأي إفصاح تلزمها به أنظمة المملكة.",
+       "en": "Notice to you of any disclosure Saudi law requires of it."
+      },
+      {
+       "n": "5",
+       "ar": "جهات المعالجة الفرعية ومن سيفصح له.",
+       "en": "Sub-processors and anyone else who gets the data."
+      }
+     ],
+     "proof_ar": "اتفاقيات جهات المعالجة.",
+     "proof_en": "The processor agreements."
+    },
+    {
+     "id": "6-5",
+     "refs": [
+      "law",
+      "reg"
+     ],
+     "ref_ar": "النظام (8) واللائحة (17)",
+     "ref_en": "Law (8), Regulation (17)",
+     "ar": "أن تعطيها تعليمات واضحة وتتحقق دوريا من التزامها، وتبقى أنت المسؤول أمام أصحاب البيانات وسدايا.",
+     "en": "Give it clear instructions and check its compliance periodically. You stay responsible to data subjects and SDAIA.",
+     "when": [
+      "processor"
+     ],
+     "proof_ar": "تقارير التحقق الدوري.",
+     "proof_en": "Periodic verification reports."
+    },
+    {
+     "id": "6-6",
+     "refs": [
+      "reg"
+     ],
+     "ref_ar": "اللائحة (17)",
+     "ref_en": "Regulation (17)",
+     "ar": "ألا تتعاقد جهة المعالجة مع جهة فرعية إلا بموافقتك المسبقة، ولك الاعتراض خلال المدة المتفق عليها.",
+     "en": "The processor engages a sub-processor only with your prior approval, and you can object within the agreed period.",
+     "when": [
+      "processor"
+     ],
+     "proof_ar": "سجل الموافقات على الجهات الفرعية.",
+     "proof_en": "The log of sub-processor approvals."
+    },
+    {
+     "id": "6-7",
+     "refs": [
+      "law",
+      "tr"
+     ],
+     "ref_ar": "النظام (29) ولائحة النقل (2)",
+     "ref_en": "Law (29), Transfer Regulation (2)",
+     "ar": "ألا تنقل البيانات إلى خارج المملكة إلا لغرض يجيزه النظام أو لائحة النقل، دون مساس بالأمن الوطني، وإلى مستوى حماية مناسب، وبالحد الأدنى منها.",
+     "en": "Transfer data outside the Kingdom only for a purpose the Law or the Transfer Regulation allows, without harm to national security, to a place with adequate protection, and with the minimum data.",
+     "when": [
+      "abroad"
+     ],
+     "proof_ar": "قائمة عمليات النقل وغرض كل منها.",
+     "proof_en": "A list of transfers and the purpose of each."
+    },
+    {
+     "id": "6-8",
+     "refs": [
+      "tr"
+     ],
+     "ref_ar": "لائحة النقل (4)",
+     "ref_en": "Transfer Regulation (4)",
+     "ar": "إذا لم يتوفر مستوى حماية مناسب، ألا تعتمد على الإعفاء إلا بأحد هذه الضمانات وفي الحالات التي تحددها اللائحة.",
+     "en": "If protection there is not adequate, rely on an exemption only with one of these safeguards and in the cases the Regulation sets.",
+     "when": [
+      "abroad"
+     ],
+     "items": [
+      {
+       "n": "1",
+       "ar": "البنود التعاقدية القياسية.",
+       "en": "Standard contractual clauses."
+      },
+      {
+       "n": "2",
+       "ar": "القواعد المشتركة الملزمة لمجموعة الكيانات.",
+       "en": "Binding common rules within a group."
+      },
+      {
+       "n": "3",
+       "ar": "شهادة اعتماد لدى المستلم.",
+       "en": "An accreditation certificate held by the recipient."
+      }
+     ],
+     "proof_ar": "البنود الموقعة أو القواعد المعتمدة أو الشهادة.",
+     "proof_en": "The signed clauses, approved rules or certificate."
+    },
+    {
+     "id": "6-9",
+     "refs": [
+      "tr"
+     ],
+     "ref_ar": "لائحة النقل (7)",
+     "ref_en": "Transfer Regulation (7)",
+     "ar": "أن تقوم مخاطر النقل قبله إذا اعتمدت على إعفاء، أو كان نقلا مستمرا أو واسعا لبيانات حساسة.",
+     "en": "Assess the risks before a transfer that relies on an exemption, or a continuous or large-scale transfer of sensitive data.",
+     "when": [
+      "abroad"
+     ],
+     "proof_ar": "تقويم مخاطر النقل.",
+     "proof_en": "The transfer risk assessment."
+    },
+    {
+     "id": "6-10",
+     "refs": [
+      "tr"
+     ],
+     "ref_ar": "لائحة النقل (5، 6)",
+     "ref_en": "Transfer Regulation (5, 6)",
+     "ar": "أن تسري أحكام النظام على أي نقل لاحق، وتوقف النقل وتشعر المستلم إذا لم تعد الضمانات كافية.",
+     "en": "Apply the Law to any onward transfer. If the safeguards no longer hold, stop the transfer and notify the recipient.",
+     "when": [
+      "abroad"
+     ],
+     "proof_ar": "بند النقل اللاحق في الاتفاق.",
+     "proof_en": "The onward transfer clause in the agreement."
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ar": "الاحتفاظ والإتلاف",
+   "en": "Retention and destruction",
+   "short_ar": "الاحتفاظ والإتلاف",
+   "short_en": "Retention",
+   "goal_ar": "متى تنتهي حاجتك إلى البيانات، وكيف تتخلص منها.",
+   "goal_en": "When you stop needing the data, and how you dispose of it.",
+   "units": [
+    {
+     "id": "7-1",
+     "refs": [
+      "law",
+      "reg"
+     ],
+     "ref_ar": "النظام (11، 18) واللائحة (8)",
+     "ref_en": "Law (11, 18), Regulation (8)",
+     "ar": "أن تتلف البيانات في هذه الحالات.",
+     "en": "Destroy data in these cases.",
+     "items": [
+      {
+       "n": "1",
+       "ar": "طلب صاحبها إتلافها.",
+       "en": "The data subject asks."
+      },
+      {
+       "n": "2",
+       "ar": "زالت الحاجة إليها للغرض الذي جمعت له.",
+       "en": "It is no longer needed for its purpose."
+      },
+      {
+       "n": "3",
+       "ar": "عدل عن موافقته وكانت المسوغ الوحيد.",
+       "en": "Consent was the only basis and has been withdrawn."
+      },
+      {
+       "n": "4",
+       "ar": "علمت أنها تعالج بطريقة مخالفة للنظام.",
+       "en": "You learn that it is processed unlawfully."
+      }
+     ],
+     "proof_ar": "جدول مدد الاحتفاظ وسجل الإتلاف.",
+     "proof_en": "The retention schedule and the destruction log."
+    },
+    {
+     "id": "7-2",
+     "refs": [
+      "reg"
+     ],
+     "ref_ar": "اللائحة (8)",
+     "ref_en": "Regulation (8)",
+     "ar": "أن يشمل الإتلاف كل النسخ ومنها الاحتياطية، وتشعر من أفصحت لهم وتطلب منهم الإتلاف.",
+     "en": "Include every copy, backups too. Notify those you disclosed the data to and ask them to destroy it.",
+     "proof_ar": "محضر إتلاف يشمل النسخ الاحتياطية.",
+     "proof_en": "A destruction record that covers backups."
+    },
+    {
+     "id": "7-3",
+     "refs": [
+      "law"
+     ],
+     "ref_ar": "النظام (18)",
+     "ref_en": "Law (18)",
+     "ar": "ألا تحتفظ بها بعد انتهاء الغرض إلا إذا أزلت ما يحدد الهوية، أو ألزمك نظام بمدة، أو تعلقت بقضية منظورة.",
+     "en": "Keep it after the purpose ends only if you remove what identifies the person, a law sets a period, or it relates to a case before a court.",
+     "proof_ar": "سند كل مدة احتفاظ في الجدول.",
+     "proof_en": "The ground for each period in the schedule."
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ar": "المسؤول والسجلات",
+   "en": "Officer and records",
+   "short_ar": "المسؤول والسجلات",
+   "short_en": "Officer, records",
+   "goal_ar": "من يتابع الالتزام، وما تثبته به أمام سدايا.",
+   "goal_en": "Who follows up compliance, and what you show SDAIA.",
+   "units": [
+    {
+     "id": "8-1",
+     "refs": [
+      "law",
+      "reg"
+     ],
+     "ref_ar": "النظام (30) واللائحة (32)",
+     "ref_en": "Law (30), Regulation (32)",
+     "ar": "أن تعين مسؤولا لحماية البيانات إذا كنت جهة عامة تعالجها على نطاق واسع، أو قامت أنشطتك الأساسية على مراقبة منتظمة أو على بيانات حساسة، ويجوز أن يكون متعاقدا.",
+     "en": "Appoint a data protection officer if you are a public entity that processes data at large scale, or if your core activities rest on regular monitoring or sensitive data. The officer may be a contractor.",
+     "when": [
+      "public",
+      "watch",
+      "sensitive",
+      "health"
+     ],
+     "proof_ar": "قرار التعيين.",
+     "proof_en": "The appointment decision."
+    },
+    {
+     "id": "8-2",
+     "refs": [
+      "dpo"
+     ],
+     "ref_ar": "قواعد المسؤول (7، 9)",
+     "ref_en": "Officer Rules (7, 9)",
+     "ar": "أن ترسل بيانات المسؤول إلى سدايا عبر منصتها فور تعيينه، وتتيح لأصحاب البيانات التواصل معه، وتوفر له الموارد ولا تكلفه بما يتعارض مع مهمته.",
+     "en": "Send the officer’s details to SDAIA through its platform once appointed, and let data subjects reach them. Provide resources, and give them no task that conflicts with the role.",
+     "when": [
+      "public",
+      "watch",
+      "sensitive",
+      "health"
+     ],
+     "proof_ar": "ما يثبت التسجيل في المنصة.",
+     "proof_en": "Proof of registration on the platform."
+    },
+    {
+     "id": "8-3",
+     "refs": [
+      "law",
+      "reg"
+     ],
+     "ref_ar": "النظام (31) واللائحة (33)",
+     "ref_en": "Law (31), Regulation (33)",
+     "ar": "أن تحتفظ بسجل مكتوب ومحدث لأنشطة المعالجة، فيه على الأقل ما يلي.",
+     "en": "Keep a written, current record of processing activities with at least the following.",
+     "items": [
+      {
+       "n": "1",
+       "ar": "اسم الجهة وبيانات التواصل ومسؤول حماية البيانات.",
+       "en": "The entity’s name and contact details, and the data protection officer."
+      },
+      {
+       "n": "2",
+       "ar": "أغراض المعالجة.",
+       "en": "The purposes."
+      },
+      {
+       "n": "3",
+       "ar": "فئات البيانات وفئات أصحابها.",
+       "en": "The categories of data and of data subjects."
+      },
+      {
+       "n": "4",
+       "ar": "مدة الاحتفاظ بكل فئة.",
+       "en": "The retention period of each category."
+      },
+      {
+       "n": "5",
+       "ar": "من يفصح لهم عنها.",
+       "en": "Who it is disclosed to."
+      },
+      {
+       "n": "6",
+       "ar": "النقل إلى خارج المملكة ومسوغه ومن يستلمها.",
+       "en": "Transfers outside the Kingdom, their basis and the recipients."
+      },
+      {
+       "n": "7",
+       "ar": "وسائل الحماية التنظيمية والتقنية.",
+       "en": "The organisational and technical measures."
+      }
+     ],
+     "proof_ar": "سجل أنشطة المعالجة.",
+     "proof_en": "The record of processing activities."
+    },
+    {
+     "id": "8-4",
+     "refs": [
+      "law",
+      "reg"
+     ],
+     "ref_ar": "النظام (31) واللائحة (33)",
+     "ref_en": "Law (31), Regulation (33)",
+     "ar": "أن تبقي السجل طوال المعالجة و5 سنوات بعد انتهاء النشاط، وتتيحه لسدايا عند طلبها.",
+     "en": "Keep the record for as long as the processing lasts and 5 years after the activity ends, and give it to SDAIA on request.",
+     "proof_ar": "مدة حفظ السجل في جدول الاحتفاظ.",
+     "proof_en": "The record’s own period in the retention schedule."
+    },
+    {
+     "id": "8-5",
+     "refs": [
+      "reg",
+      "nr"
+     ],
+     "ref_ar": "اللائحة (34) وقواعد السجل الوطني (2)",
+     "ref_en": "Regulation (34), Register Rules (2)",
+     "ar": "أن تسجل في السجل الوطني لجهات التحكم إذا كنت من هذه الفئات.",
+     "en": "Register in the National Register of Controllers if you are one of these.",
+     "items": [
+      {
+       "n": "1",
+       "ar": "جهة عامة.",
+       "en": "A public entity."
+      },
+      {
+       "n": "2",
+       "ar": "جهة نشاطها الرئيسي معالجة البيانات الشخصية.",
+       "en": "A controller whose main activity is processing personal data."
+      },
+      {
+       "n": "3",
+       "ar": "جهة تعالج بيانات حساسة.",
+       "en": "A controller that processes sensitive data."
+      },
+      {
+       "n": "4",
+       "ar": "فرد يعالج بيانات شخصية لغير الاستخدام الشخصي أو العائلي.",
+       "en": "An individual who processes personal data beyond personal or family use."
+      }
+     ],
+     "proof_ar": "شهادة التسجيل أو سبب عدم اللزوم.",
+     "proof_en": "The registration certificate, or why it does not apply."
+    },
+    {
+     "id": "8-6",
+     "refs": [
+      "law"
+     ],
+     "ref_ar": "النظام (30، 37)",
+     "ref_en": "Law (30, 37)",
+     "ar": "أن تتعاون مع سدايا وتقدم ما تطلبه من وثائق ومعلومات عند الرقابة أو التفتيش.",
+     "en": "Cooperate with SDAIA, and provide the documents and information it asks for during supervision or inspection.",
+     "proof_ar": "اسم من يستقبل طلبات سدايا.",
+     "proof_en": "The name of the person who receives SDAIA’s requests."
+    }
+   ]
+  }
+ ]
+}

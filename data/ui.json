@@ -1,0 +1,678 @@
+{
+ "left": {
+  "ar": "بقي {n} من {m}",
+  "en": "{n} of {m} left"
+ },
+ "all_done": {
+  "ar": "اكتملت",
+  "en": "Complete"
+ },
+ "t_list": {
+  "ar": "التقييم",
+  "en": "Assessment"
+ },
+ "t_forms": {
+  "ar": "النماذج",
+  "en": "Forms"
+ },
+ "t_report": {
+  "ar": "التقرير",
+  "en": "Report"
+ },
+ "tabs": {
+  "ar": "أقسام الأداة",
+  "en": "Sections of the tool"
+ },
+ "theme": {
+  "ar": "الوضع الفاتح أو الداكن",
+  "en": "Light or dark"
+ },
+ "filter": {
+  "ar": "ما يعرض",
+  "en": "What to show"
+ },
+ "f_open": {
+  "ar": "ما بقي",
+  "en": "Still open"
+ },
+ "st_done": {
+  "ar": "مطبق",
+  "en": "Met"
+ },
+ "st_partial": {
+  "ar": "جزئيا",
+  "en": "Partly"
+ },
+ "st_missing": {
+  "ar": "غير مطبق",
+  "en": "Not met"
+ },
+ "st_na": {
+  "ar": "لا ينطبق",
+  "en": "Not applicable"
+ },
+ "st_open": {
+  "ar": "لم يقيم",
+  "en": "Not assessed"
+ },
+ "more": {
+  "ar": "المسؤول والدليل",
+  "en": "Owner and evidence"
+ },
+ "proof": {
+  "ar": "دليل مقترح منا: {x}",
+  "en": "Evidence we suggest: {x}"
+ },
+ "owner": {
+  "ar": "المسؤول",
+  "en": "Owner"
+ },
+ "ev_field": {
+  "ar": "مكان الدليل",
+  "en": "Where the evidence is"
+ },
+ "counted": {
+  "ar": "ما لم تقيمه يحسب غير مطبق، والمطبق جزئيا يحسب نصفا.",
+  "en": "What you have not assessed counts as not met. Partly met counts as half."
+ },
+ "now": {
+  "ar": "الآن",
+  "en": "Now"
+ },
+ "sent": {
+  "ar": "أرسل",
+  "en": "Sent"
+ },
+ "left_t": {
+  "ar": "بقي {h} ساعة و{m} دقيقة",
+  "en": "{h} h {m} min left"
+ },
+ "late": {
+  "ar": "مضى الموعد",
+  "en": "The deadline has passed"
+ },
+ "h_know": {
+  "ar": "العلم",
+  "en": "Known"
+ },
+ "hour": {
+  "ar": "{n} ساعة",
+  "en": "{n} h"
+ },
+ "ics": {
+  "ar": "أضف المواعيد إلى تقويمك",
+  "en": "Add the deadlines to your calendar"
+ },
+ "print": {
+  "ar": "اطبع التقرير",
+  "en": "Print the report"
+ },
+ "save": {
+  "ar": "احفظ التقييم",
+  "en": "Save the assessment"
+ },
+ "open": {
+  "ar": "افتح تقييما محفوظا",
+  "en": "Open a saved one"
+ },
+ "csv": {
+  "ar": "سجل Excel",
+  "en": "Excel register"
+ },
+ "clear": {
+  "ar": "امسح كل شيء",
+  "en": "Clear everything"
+ },
+ "rep_date": {
+  "ar": "التاريخ",
+  "en": "Date"
+ },
+ "rep_unset": {
+  "ar": "لم يحدد",
+  "en": "Not set"
+ },
+ "c_status": {
+  "ar": "الحالة",
+  "en": "Result"
+ },
+ "c_owner": {
+  "ar": "المسؤول",
+  "en": "Owner"
+ },
+ "c_evidence": {
+  "ar": "الدليل",
+  "en": "Evidence"
+ },
+ "saved": {
+  "ar": "نزل الملف",
+  "en": "File downloaded"
+ },
+ "opened": {
+  "ar": "فتح التقييم",
+  "en": "Assessment opened"
+ },
+ "cleared": {
+  "ar": "مسح كل شيء",
+  "en": "Everything is cleared"
+ },
+ "badfile": {
+  "ar": "هذا الملف ليس من هذه الأداة",
+  "en": "This file is not from this tool"
+ },
+ "private": {
+  "ar": "يبقى ما تكتبه في متصفحك ولا يرسل إلى أي مكان.",
+  "en": "What you enter stays in your browser and is sent nowhere."
+ },
+ "code": {
+  "ar": "الكود على GitHub",
+  "en": "Code on GitHub"
+ },
+ "new_breach": {
+  "ar": "ابدأ حالة جديدة",
+  "en": "Start a new case"
+ },
+ "sure_b": {
+  "ar": "ستمسح تفاصيل هذا التسرب، فهل تريد المتابعة؟",
+  "en": "This clears the details of this breach. Continue?"
+ },
+ "in_hours": {
+  "ar": "خلال {n} ساعة من العلم",
+  "en": "Within {n} hours of learning of it"
+ },
+ "b_measures": {
+  "ar": "التدابير المتخذة",
+  "en": "Measures taken"
+ },
+ "title": {
+  "ar": "نظام حماية البيانات الشخصية السعودي",
+  "en": "Saudi Personal Data Protection Law"
+ },
+ "edition": {
+  "ar": "المرسوم الملكي م/19 المعدل بالمرسوم م/148",
+  "en": "Royal Decree M/19 as amended by M/148"
+ },
+ "ask_h": {
+  "ar": "هل تحمي بيانات الناس كما يطلب النظام؟",
+  "en": "Do you protect people’s data the way the law asks?"
+ },
+ "lead": {
+  "ar": "اختر ما ينطبق على جهتك، وقيم التزاماتها، ونزل النماذج المطلوبة، واحسب مهلة إشعار سدايا ومهلة الرد على الطلبات.",
+  "en": "Tick what applies to your entity, assess its obligations, download the forms it needs, and work out when to notify SDAIA and when to answer requests."
+ },
+ "cases": {
+  "ar": "ماذا تفعل جهتكم؟",
+  "en": "What does your entity do?"
+ },
+ "q_sensitive": {
+  "ar": "بيانات حساسة، مثل القياسات الحيوية",
+  "en": "Sensitive data, such as biometrics"
+ },
+ "q_health": {
+  "ar": "بيانات صحية",
+  "en": "Health data"
+ },
+ "q_credit": {
+  "ar": "بيانات ائتمانية",
+  "en": "Credit data"
+ },
+ "q_minors": {
+  "ar": "بيانات أطفال أو ناقصي أهلية",
+  "en": "Data of children or people without full capacity"
+ },
+ "q_watch": {
+  "ar": "مراقبة مستمرة أو قرارات آلية",
+  "en": "Continuous monitoring or automated decisions"
+ },
+ "q_indirect": {
+  "ar": "بيانات من غير أصحابها",
+  "en": "Data that comes from someone else"
+ },
+ "q_processor": {
+  "ar": "جهة أخرى تعالج البيانات عنكم",
+  "en": "Another party processes data for you"
+ },
+ "q_abroad": {
+  "ar": "نقل البيانات خارج المملكة",
+  "en": "Data leaves the Kingdom"
+ },
+ "q_market": {
+  "ar": "رسائل دعائية أو تسويق مباشر",
+  "en": "Promotional messages or direct marketing"
+ },
+ "q_legit": {
+  "ar": "الاعتماد على المصلحة المشروعة",
+  "en": "Reliance on legitimate interest"
+ },
+ "q_research": {
+  "ar": "أبحاث أو إحصاءات",
+  "en": "Research or statistics"
+ },
+ "q_public": {
+  "ar": "جهة عامة",
+  "en": "A public entity"
+ },
+ "count_l": {
+  "ar": "التزاما على جهتكم",
+  "en": "obligations on your entity"
+ },
+ "fits": {
+  "ar": "على من يسري النظام؟",
+  "en": "Who does the law bind?"
+ },
+ "fits_1": {
+  "ar": "يسري على كل جهة تعالج بيانات أفراد داخل المملكة بأي وسيلة، وعلى الجهات خارجها إذا عالجت بيانات أفراد مقيمين فيها.",
+  "en": "It binds every entity that processes the data of individuals inside the Kingdom by any means, and entities outside it that process the data of individuals who live there."
+ },
+ "fits_2": {
+  "ar": "لا يسري على استخدام الفرد للبيانات في نطاق أسرته ودائرته الاجتماعية المحدودة ما لم ينشرها أو يفصح عنها.",
+  "en": "It does not cover what an individual does with data within their family and close social circle, unless they publish or disclose it."
+ },
+ "sheet_l": {
+  "ar": "كل كلمة في الصفحة التزام، ويغطيها شريط أسود حين تطبقه، كما تحجب البيانات في الوثائق.",
+  "en": "Each word on the page is an obligation. A black bar covers it once you meet it, the way data is redacted in documents."
+ },
+ "f_must": {
+  "ar": "ما يلزمكم",
+  "en": "Binds you"
+ },
+ "f_all": {
+  "ar": "كل الالتزامات",
+  "en": "All"
+ },
+ "t_clock": {
+  "ar": "عند التسرب",
+  "en": "Breach"
+ },
+ "t_dates": {
+  "ar": "المهل",
+  "en": "Time limits"
+ },
+ "t_sources": {
+  "ar": "المصدر",
+  "en": "Source"
+ },
+ "skip": {
+  "ar": "انتقل إلى الالتزامات",
+  "en": "Skip to the obligations"
+ },
+ "search": {
+  "ar": "ابحث في الالتزامات",
+  "en": "Search the obligations"
+ },
+ "nothing": {
+  "ar": "لا يوجد التزام بهذا الوصف، فجرب كلمة أخرى أو اعرض كل الالتزامات.",
+  "en": "No obligation matches. Try another word or show all obligations."
+ },
+ "must": {
+  "ar": "يلزم",
+  "en": "Binds"
+ },
+ "not": {
+  "ar": "لا يلزم بحسب ما اخترته",
+  "en": "Does not bind, by what you ticked"
+ },
+ "met": {
+  "ar": "من الالتزامات مطبق",
+  "en": "of the obligations met"
+ },
+ "clock_t": {
+  "ar": "إشعار التسرب",
+  "en": "Breach notice"
+ },
+ "clock_p": {
+  "ar": "اكتب متى علمتم بالتسرب لتعرف آخر موعد لإشعار سدايا، والمهلة ساعات متصلة تشمل الليل والإجازات، بتوقيت السعودية.",
+  "en": "Enter when you learned of the breach to get the last time to notify SDAIA. The hours run without a break, through nights and holidays, in Saudi time."
+ },
+ "known": {
+  "ar": "وقت العلم بالتسرب، بتوقيت السعودية",
+  "en": "When you learned of the breach, Saudi time"
+ },
+ "safe": {
+  "ar": "لا يضر التسرب بالبيانات ولا بأصحابها ولا يتعارض مع حقوقهم أو مصالحهم",
+  "en": "The breach does not harm the data or its owners, or conflict with their rights or interests"
+ },
+ "who_authority": {
+  "ar": "إشعار سدايا",
+  "en": "Notify SDAIA"
+ },
+ "who_users": {
+  "ar": "إشعار أصحاب البيانات",
+  "en": "Notify the data subjects"
+ },
+ "no_hours": {
+  "ar": "دون تأخير غير مبرر، ولا تحدد اللائحة عدد ساعات",
+  "en": "Without undue delay. The Regulation sets no number of hours"
+ },
+ "waived": {
+  "ar": "غير لازم بحسب المادة 24، ووثق سبب ذلك",
+  "en": "Not required under article 24. Document why"
+ },
+ "others": {
+  "ar": "قد تلزمكم أيضا بلاغات أخرى، مثل بلاغ الهيئة الوطنية للأمن السيبراني، وإشعار سدايا لا يغني عنها.",
+  "en": "You may also owe other reports, such as one to the National Cybersecurity Authority. Notifying SDAIA does not replace them."
+ },
+ "notice_t": {
+  "ar": "تفاصيل الإشعار",
+  "en": "Details of the notice"
+ },
+ "notice_p": {
+  "ar": "تطلب المادة 24 هذه المعلومات في الإشعار، وما تتركه فارغا يبقى خانة تملأ في الملف.",
+  "en": "Article 24 asks for this information in the notice. What you leave empty stays as a blank in the file."
+ },
+ "b_nature": {
+  "ar": "ما حدث ومتى وكيف",
+  "en": "What happened, when and how"
+ },
+ "b_data": {
+  "ar": "نوع البيانات",
+  "en": "Type of data"
+ },
+ "b_people": {
+  "ar": "فئات أصحاب البيانات وعددهم",
+  "en": "Categories and number of data subjects"
+ },
+ "b_effects": {
+  "ar": "المخاطر والأثر",
+  "en": "Risks and impact"
+ },
+ "b_next": {
+  "ar": "ما يمنع تكرار الحادثة",
+  "en": "What will prevent a repeat"
+ },
+ "b_advice": {
+  "ar": "ما ننصح به أصحاب البيانات",
+  "en": "What you advise data subjects to do"
+ },
+ "b_contact": {
+  "ar": "بيانات التواصل",
+  "en": "Contact details"
+ },
+ "notice_b": {
+  "ar": "نزل إشعار سدايا",
+  "en": "Download the notice to SDAIA"
+ },
+ "people_b": {
+  "ar": "نزل إشعار أصحاب البيانات",
+  "en": "Download the notice to data subjects"
+ },
+ "dates_t": {
+  "ar": "مهل أخرى في اللائحة",
+  "en": "Other time limits in the Regulation"
+ },
+ "dates_p": {
+  "ar": "اكتب التاريخ لتعرف آخر يوم، ثم أضف المواعيد إلى تقويمك.",
+  "en": "Enter a date to get the last day, then add the dates to your calendar."
+ },
+ "d_request": {
+  "ar": "الرد على طلب صاحب بيانات",
+  "en": "Answering a data subject’s request"
+ },
+ "d_request_p": {
+  "ar": "ينفذ الطلب خلال 30 يوما من تلقيه، وتصبح 60 يوما بعد التمديد.",
+  "en": "A request is carried out within 30 days of receiving it, or 60 once extended."
+ },
+ "d_request_i": {
+  "ar": "تاريخ تلقي الطلب",
+  "en": "Date the request was received"
+ },
+ "longer": {
+  "ar": "مددنا وأشعرنا صاحب الطلب بالمبررات",
+  "en": "We extended it and told the person why"
+ },
+ "d_indirect": {
+  "ar": "إبلاغ من جمعت بياناته من غيره",
+  "en": "Telling someone whose data came from another source"
+ },
+ "d_indirect_p": {
+  "ar": "يبلغ خلال 30 يوما من تلقي بياناته.",
+  "en": "They are told within 30 days of the data being received."
+ },
+ "d_indirect_i": {
+  "ar": "تاريخ تلقي البيانات",
+  "en": "Date the data was received"
+ },
+ "d_ended": {
+  "ar": "حفظ سجل نشاط المعالجة",
+  "en": "Keeping the record of a processing activity"
+ },
+ "d_ended_p": {
+  "ar": "يحفظ السجل 5 سنوات بعد انتهاء النشاط.",
+  "en": "The record is kept for 5 years after the activity ends."
+ },
+ "d_ended_i": {
+  "ar": "تاريخ انتهاء النشاط",
+  "en": "Date the activity ended"
+ },
+ "last": {
+  "ar": "آخر يوم",
+  "en": "Last day"
+ },
+ "until": {
+  "ar": "يحفظ حتى",
+  "en": "Keep until"
+ },
+ "pick": {
+  "ar": "اكتب التاريخ",
+  "en": "Enter the date"
+ },
+ "brand_s": {
+  "ar": "حماية البيانات في السعودية",
+  "en": "Saudi data protection"
+ },
+ "in_days": {
+  "ar": "بعد {n}",
+  "en": "In {n}"
+ },
+ "today": {
+  "ar": "اليوم",
+  "en": "Today"
+ },
+ "late_d": {
+  "ar": "مضى عليه {n}",
+  "en": "{n} ago"
+ },
+ "ev_request": {
+  "ar": "آخر يوم للرد على طلب صاحب البيانات",
+  "en": "Last day to answer the data subject’s request"
+ },
+ "ev_indirect": {
+  "ar": "آخر يوم لإبلاغ صاحب البيانات بمصدر بياناته",
+  "en": "Last day to tell the data subject where their data came from"
+ },
+ "ev_ended": {
+  "ar": "انتهاء مدة حفظ سجل نشاط المعالجة",
+  "en": "The processing record can be disposed of"
+ },
+ "forms_t": {
+  "ar": "النماذج",
+  "en": "Forms"
+ },
+ "forms_p": {
+  "ar": "ملفات Word جاهزة للتعبئة، تتغير فقرات بعضها بحسب ما اخترته أعلاه، وراجعها مع إدارتك القانونية قبل استخدامها.",
+  "en": "Word files ready to fill in. The sections of some follow what you ticked above. Have your legal department review them before use."
+ },
+ "entity": {
+  "ar": "اسم الجهة",
+  "en": "Name of the entity"
+ },
+ "fm_policy": {
+  "ar": "سياسة الخصوصية",
+  "en": "Privacy policy"
+ },
+ "fm_policy_p": {
+  "ar": "تتاح لأصحاب البيانات قبل جمع بياناتهم، بحسب المادة 12 من النظام.",
+  "en": "Made available to data subjects before you collect, under article 12 of the Law."
+ },
+ "fm_consent": {
+  "ar": "موافقة على المعالجة",
+  "en": "Consent to processing"
+ },
+ "fm_consent_p": {
+  "ar": "موافقة مستقلة لكل غرض، بحسب المادة 11 من اللائحة.",
+  "en": "A separate consent for each purpose, under article 11 of the Regulation."
+ },
+ "fm_record": {
+  "ar": "سجل نشاط معالجة",
+  "en": "Record of a processing activity"
+ },
+ "fm_record_p": {
+  "ar": "فيه المعلومات التي تطلبها المادة 33 من اللائحة.",
+  "en": "Holds the information article 33 of the Regulation asks for."
+ },
+ "fm_dpia": {
+  "ar": "تقويم الأثر",
+  "en": "Impact assessment"
+ },
+ "fm_dpia_p": {
+  "ar": "للبيانات الحساسة وربط المجموعات والحالات الأخرى في المادة 25 من اللائحة.",
+  "en": "For sensitive data, linked data sets and the other cases of article 25 of the Regulation."
+ },
+ "fm_interest": {
+  "ar": "تقويم المصلحة المشروعة",
+  "en": "Legitimate interest assessment"
+ },
+ "fm_interest_p": {
+  "ar": "يعد قبل المعالجة، بحسب المادة 16 من اللائحة.",
+  "en": "Prepared before the processing, under article 16 of the Regulation."
+ },
+ "fm_processor": {
+  "ar": "ملحق جهة المعالجة",
+  "en": "Processor annex"
+ },
+ "fm_processor_p": {
+  "ar": "يرفق بالعقد وفيه ما تطلبه المادة 17 من اللائحة.",
+  "en": "Attached to the contract, with what article 17 of the Regulation asks for."
+ },
+ "fm_transfer": {
+  "ar": "تقويم مخاطر النقل",
+  "en": "Transfer risk assessment"
+ },
+ "fm_transfer_p": {
+  "ar": "قبل نقل البيانات إلى خارج المملكة، بحسب المادة 7 من لائحة النقل.",
+  "en": "Before data leaves the Kingdom, under article 7 of the Transfer Regulation."
+ },
+ "fm_requests": {
+  "ar": "سجل الطلبات",
+  "en": "Request log"
+ },
+ "fm_requests_p": {
+  "ar": "لتوثيق كل طلب ومهلة الرد عليه، بحسب المادة 3 من اللائحة.",
+  "en": "Documents each request and its due date, under article 3 of the Regulation."
+ },
+ "fm_notice": {
+  "ar": "إشعار سدايا بالتسرب",
+  "en": "Breach notice to SDAIA"
+ },
+ "fm_notice_p": {
+  "ar": "يعبأ من قسم «عند التسرب»، ويرسل خلال 72 ساعة.",
+  "en": "Filled in from the Breach section, and sent within 72 hours."
+ },
+ "fm_people": {
+  "ar": "إشعار أصحاب البيانات بالتسرب",
+  "en": "Breach notice to data subjects"
+ },
+ "fm_people_p": {
+  "ar": "بلغة مبسطة، ويعبأ من القسم نفسه.",
+  "en": "In plain language, filled in from the same section."
+ },
+ "sure": {
+  "ar": "سيمسح التقييم والمواعيد وبيانات التسرب من هذا المتصفح، فهل تريد المتابعة؟",
+  "en": "This clears the assessment, the dates and the breach details from this browser. Continue?"
+ },
+ "rep_t": {
+  "ar": "تقرير الالتزام بنظام حماية البيانات الشخصية",
+  "en": "Compliance report, Personal Data Protection Law"
+ },
+ "rep_for": {
+  "ar": "الجهة",
+  "en": "Entity"
+ },
+ "rep_n": {
+  "ar": "الالتزامات",
+  "en": "Obligations"
+ },
+ "c_clause": {
+  "ar": "المادة",
+  "en": "Article"
+ },
+ "c_article": {
+  "ar": "المرحلة",
+  "en": "Stage"
+ },
+ "c_text": {
+  "ar": "الالتزام",
+  "en": "Obligation"
+ },
+ "c_must": {
+  "ar": "يلزم؟",
+  "en": "Binds?"
+ },
+ "src_t": {
+  "ar": "النصوص الرسمية",
+  "en": "The official texts"
+ },
+ "src_p": {
+  "ar": "قرأنا النظام بترجمة سدايا الإنجليزية بعد تعديله، واللائحة التنفيذية بنصها العربي في جريدة أم القرى، ولائحة النقل بنسختها الإنجليزية الصادرة في أغسطس 2024، أما الصياغة المختصرة والأدلة والنماذج فمن عملنا.",
+  "en": "We read the Law in SDAIA’s English translation after its amendment, the Implementing Regulation in its Arabic text in the Umm Al-Qura gazette, and the Transfer Regulation in its English version of August 2024. The short wording, the evidence and the forms are our own work."
+ },
+ "src_law": {
+  "ar": "النظام بعد التعديل، ترجمة سدايا، PDF",
+  "en": "The Law as amended, SDAIA translation, PDF"
+ },
+ "src_reg": {
+  "ar": "اللائحة التنفيذية، جريدة أم القرى، بالعربية",
+  "en": "Implementing Regulation, Umm Al-Qura, in Arabic"
+ },
+ "src_tr": {
+  "ar": "لائحة نقل البيانات إلى خارج المملكة، PDF بالإنجليزية",
+  "en": "Regulation on transfer outside the Kingdom, PDF"
+ },
+ "src_dpo": {
+  "ar": "قواعد تعيين مسؤول حماية البيانات، من موقع قانونية",
+  "en": "Rules for Appointing a Data Protection Officer, on Qanoniah"
+ },
+ "src_nr": {
+  "ar": "قواعد السجل الوطني لجهات التحكم، ملخص CMS",
+  "en": "Rules of the National Register of Controllers, CMS summary"
+ },
+ "new_t": {
+  "ar": "مسودة لم تعتمد",
+  "en": "A draft not yet adopted"
+ },
+ "new_p": {
+  "ar": "طرحت سدايا في 6 أكتوبر 2026 مسودة تعديل للائحة التنفيذية وانتهى استطلاع الآراء فيها في 5 نوفمبر 2026، ولم نجد ما يفيد اعتمادها حتى 31 ديسمبر 2026، فالأداة على اللائحة النافذة، ومما تقترحه المسودة إشعار سدايا بكل تسرب ولو لم يتوقع منه ضرر، وحفظ البيانات داخل المملكة ما لم يجز نقلها.",
+  "en": "On 6 October 2026 SDAIA published a draft amendment to the Implementing Regulation, and comments closed on 5 November 2026. As of 31 December 2026 we found nothing to show it was adopted, so the tool follows the Regulation in force. Among other changes, the draft would have SDAIA notified of every breach, even one not expected to cause harm, and data kept in the Kingdom unless its transfer is allowed."
+ },
+ "src_draft": {
+  "ar": "ملخص المسودة في موقع Wadiraksa",
+  "en": "Summary of the draft on Wadiraksa"
+ },
+ "year_t": {
+  "ar": "متى نفذ؟",
+  "en": "When did it take effect?"
+ },
+ "year_p": {
+  "ar": "بدأ تطبيق النظام فعليا في 14 سبتمبر 2024.",
+  "en": "Enforcement of the Law began on 14 September 2024."
+ },
+ "fine_t": {
+  "ar": "العقوبات",
+  "en": "Penalties"
+ },
+ "fine_p": {
+  "ar": "تعاقب المادة 35 من أفصح عن بيانات حساسة أو نشرها بقصد الإضرار بصاحبها أو تحقيق منفعة شخصية بالسجن مدة لا تتجاوز سنتين وبغرامة لا تتجاوز 3,000,000 ريال أو بإحداهما، وتجيز المادة 36 في بقية المخالفات الإنذار أو غرامة لا تتجاوز 5,000,000 ريال، ويجوز مضاعفة الغرامة عند التكرار، ولمن تضرر أن يطالب بالتعويض بحسب المادة 40.",
+  "en": "Under article 35, disclosing or publishing sensitive data to harm its owner or for personal benefit is punished by up to two years in prison, a fine of up to 3,000,000 riyals, or both. For other violations, article 36 allows a warning or a fine of up to 5,000,000 riyals. Fines can be doubled for a repeat. Anyone harmed can claim compensation under article 40."
+ },
+ "unit_t": {
+  "ar": "كيف عددنا الالتزامات",
+  "en": "How the obligations are counted"
+ },
+ "unit_p": {
+  "ar": "لا يرقم النظام التزاماته في قائمة واحدة، لذلك جمعنا ما يخص كل موضوع من النظام ولوائحه في التزام واحد ورتبناها بحسب رحلة البيانات، فصارت 59 التزاما، منها 37 تلزم كل جهة و22 تتوقف على ما تفعله، ومع كل التزام أرقام مواده.",
+  "en": "The Law does not number its obligations in one list. We joined what the Law and its regulations say on each subject into one obligation, and ordered them by the journey of the data. That makes 59: 37 bind every entity and 22 depend on what it does. Each shows its articles."
+ },
+ "indep": {
+  "ar": "أداة مستقلة لا صلة لها بالهيئة السعودية للبيانات والذكاء الاصطناعي، والنص المعتمد هو النظام ولوائحه بالعربية.",
+  "en": "An independent tool with no link to the Saudi Data and AI Authority. The text that counts is the Law and its regulations in Arabic."
+ }
+}
